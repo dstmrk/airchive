@@ -59,8 +59,7 @@ export function aheadPadding(height: number) {
  * ill. A button on the map starts and stops it.
  */
 export type ThreeDEvent =
-	| { type: "toggle" }
-	| { type: "reset"; reduced: boolean };
+	{ type: "toggle" } | { type: "reset"; reduced: boolean };
 
 export function threeD(on: boolean, event: ThreeDEvent): boolean {
 	switch (event.type) {

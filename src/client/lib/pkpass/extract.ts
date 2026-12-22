@@ -21,9 +21,7 @@ const MAX_ENTRIES = 200;
 const CHUNK_BYTES = 1024;
 
 export type PkpassErrorCode =
-	| "file_too_large"
-	| "not_a_pass"
-	| "pass_json_too_large";
+	"file_too_large" | "not_a_pass" | "pass_json_too_large";
 
 export class PkpassError extends Error {
 	constructor(readonly code: PkpassErrorCode) {
